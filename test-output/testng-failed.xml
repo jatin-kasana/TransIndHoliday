@@ -3,15 +3,17 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="com.Framework.TestCase.LoginOraganHRM">
+      <class name="com.Framework.TestCase.TransEnqTest">
         <methods>
-          <include name="loginApp"/>
+          <include name="hoverMenuTest"/>
+          <include name="filterPackagesTest"/>
           <include name="tearDown"/>
+          <include name="loginApp"/>
           <include name="SetUp"/>
           <include name="BrowserTest"/>
           <include name="tearDownMethod"/>
         </methods>
-      </class> <!-- com.Framework.TestCase.LoginOraganHRM -->
+      </class> <!-- com.Framework.TestCase.TransEnqTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
